@@ -1,0 +1,8 @@
+build/
+*.exe
+*.o
+.commitcrate/
+demo/
+secret-test-backup.txt
+CommitCrate-Release/
+.vscode/
